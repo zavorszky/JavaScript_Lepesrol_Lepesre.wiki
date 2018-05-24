@@ -12,5 +12,4 @@ Erre lehet számítani.
 
 ***
 
-## Rövidítések
-* JS - JavaScript
+[Rövidítések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Roviditesek)
