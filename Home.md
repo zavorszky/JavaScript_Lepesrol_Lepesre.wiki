@@ -1,0 +1,15 @@
+# JavaScript_Lepesrol_Lepesre
+Ezek az én lépéseim, csoszogásom, a JavaScript birodalomban...
+## Cél
+Egy HTML dokumentumot szeretnék létrehozni és közben megtanulni az alapokat.
+Szeretném, ha a JavaScript kódrészletek felhasználhatók lennének.
+A HTML, a CSS használatát is próbálgatom.
+Erre lehet számítani.
+## Megvalósítandók
+* [ ] JS forrás kód megjelenítés HTML lapon.
+* [x] HTML kód megjelenítése HTML lapon.
+
+***
+
+## Rövidítések
+* JS - JavaScript
