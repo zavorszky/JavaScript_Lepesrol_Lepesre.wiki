@@ -1,0 +1,2 @@
+## Rövidítések
+* JS - JavaScript
