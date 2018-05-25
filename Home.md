@@ -25,9 +25,9 @@ Példa: A 01-es témának 1 példája van.
 
 JSLL01.html
 
-JSLL01_11.html
+JSLL01_1.html
 
-JSLL01_11.js
+JSLL01_1.js
 
 ***
 [Kapcsolódó fejlesztések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Kapcsolodo_fejlesztesek) |
