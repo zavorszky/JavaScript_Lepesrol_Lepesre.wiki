@@ -1,4 +1,4 @@
-# JavaScript_Lepesrol_Lepesre
+# JavaScript Lepesrol Lepesre
 Ezek az én lépéseim, csoszogásom, a JavaScript birodalomban...
 ## Cél
 Egy HTML dokumentumot szeretnék létrehozni és közben megtanulni az alapokat.
