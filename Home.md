@@ -17,8 +17,17 @@ Minden témához legkevesebb 1 példa tartozik: T1 - P11; T2 - P21, P22 stb.
 A téma dokumentumok JSLL előtaggal kezdődnek:
 * JSLL , _téma_szám_ , .html
 * JSLL , _téma_szám_ , .css
+* JSLL , _téma_szám_ , "_" , _példa_szám_ , .html
 * JSLL , _téma_szám_ , "_" , _példa_szám_ , .css
 * JSLL , _téma_szám_ , "_" , _példa_szám_ , .js
+
+Példa: A 01-es témának 1 példája van.
+
+JSLL01.html
+
+JSLL01_11.html
+
+JSLL01_11.js
 
 ***
 [Kapcsolódó fejlesztések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Kapcsolodo_fejlesztesek) |
