@@ -14,20 +14,22 @@ Témák sorozata: T1, T2, ... Tn
 Minden témához legkevesebb 1 példa tartozik: T1 - P11; T2 - P21, P22 stb.
 
 **Név konvenció**
-A téma dokumentumok JSLL előtaggal kezdődnek:
-* JSLL , _téma_szám_ , .html
-* JSLL , _téma_szám_ , .css
-* JSLL , _téma_szám_ , "_" , _példa_szám_ , .html
-* JSLL , _téma_szám_ , "_" , _példa_szám_ , .css
-* JSLL , _téma_szám_ , "_" , _példa_szám_ , .js
 
-Példa: A 01-es témának 1 példája van.
+Van egy nyitó lap, és egy közös stílus lap:
+* index.html
+* index.css
 
-JSLL01.html
+A téma dokumentumok T előtaggal kezdődnek, a példák a témaszámon belül betű jelet kapnak:
+* T , _téma_szám_ , .html
+* T , _téma_szám_ , _példa_betű_ , .html
+* T , _téma_szám_ , _példa_betű_ , .css
+* T , _téma_szám_ , _példa_betű_ , .js
 
-JSLL01_1.html
+Példa:
 
-JSLL01_1.js
+A 1-es témának 1, "a" jelű példája van.
+
+T01.html; T01a.html, T01a.js
 
 ***
 [Kapcsolódó fejlesztések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Kapcsolodo_fejlesztesek) |
