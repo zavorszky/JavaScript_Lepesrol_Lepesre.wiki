@@ -33,11 +33,11 @@ A 1-es témának 1 példája van.
 
 t1.html; t1p1.html, t1p1.js
 
-
 ## Inspiráció
 
 * Tanuljuk meg a JavaScript használatát 24 óra alatt - Michael Moncur
 
 ***
-[Kapcsolódó fejlesztések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Kapcsolodo_fejlesztesek) | [Kapcsolódó fejlesztések2](Kapcsolodo_fejlesztesek)
-[Rövidítések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Roviditesek)
+
+[Kapcsolódó fejlesztések](Kapcsolodo_fejlesztesek)
+[Rövidítések](Roviditesek)
