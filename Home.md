@@ -15,27 +15,31 @@ Témák sorozata: T1, T2, ... Tn
 
 Minden témához legkevesebb 1 példa tartozik: T1 - P11; T2 - P21, P22 stb.
 
-**Név konvenció**
+### Név konvenció
 
 Van egy nyitó lap, és egy közös stílus lap:
 * index.html
 * index.css
 
 A téma dokumentumok T előtaggal kezdődnek. A példa dokumentumok mindig egy téma dokumentumhoz kapcsolódnak. A példa dokumentum nevének eleje a téma dokumentum neve, amit P követ végül a példa szám:
-* "T" , _téma_szám_ , .html
-* "T" , _téma_szám_ , "P", _példa_szám_ , .html
-* "T" , _téma_szám_ , "P", _példa_szám_ , .css
-* "T" , _téma_szám_ , "P", _példa_szám_ , .js
+* "t" , _téma_szám_ , ".html"
+* "t" , _téma_szám_ , "p", _példa_szám_ , ".html"
+* "t" , _téma_szám_ , "p", _példa_szám_ , ".css"
+* "t" , _téma_szám_ , "p", _példa_szám_ , ".js"
 
 Példa:
 
 A 1-es témának 1 példája van.
 
-T01.html; T01P01.html, T01P01.js
+t1.html; t1p1.html, t01p01.js
+
+### Kapcsolódó fejlesztések
+
+*HTML transzformáció.* A témák egy részét már feldolgoztam, de újra akarom fogalmazni, ki akarom egészíteni a téma- és példa dokumentumokat. Majd. Most folytatni szeretném az írást. A névkonvenció csak azonosít nem tükrözi a témák egymásra épülését, javasolt olvasási sorrendjét. Kellene egy lista a téma nevekkel. A témadokumentumokban "meg kell jelölni" a lapváltó A (=anchor) cimkék HREF tulajdonságát, hogy egy lista alapján módosítsák a téma dokumentumok A címkéjét. pedig megjelölt helyeknek kell lennie ami az A cimke
 
 ## Inspiráció
 
-Tanuljuk meg a JavaScript használatát 24 óra alatt - Michael Moncur
+* Tanuljuk meg a JavaScript használatát 24 óra alatt - Michael Moncur
 
 ***
 [Kapcsolódó fejlesztések](https://github.com/zavorszky/JavaScript_Lepesrol_Lepesre/wiki/Kapcsolodo_fejlesztesek) |
