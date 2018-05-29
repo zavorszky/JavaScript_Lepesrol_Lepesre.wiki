@@ -39,5 +39,4 @@ t1.html; t1p1.html, t1p1.js
 
 ***
 
-[Kapcsolódó fejlesztések](Kapcsolodo_fejlesztesek)
-[Rövidítések](Roviditesek)
+{[Kapcsolódó fejlesztések](Kapcsolodo_fejlesztesek) | [Rövidítések](Roviditesek)}
