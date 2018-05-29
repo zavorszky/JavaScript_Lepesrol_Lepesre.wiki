@@ -11,9 +11,9 @@ A HTML, a CSS használatát is próbálgatom. A Git kezelése is új. Erre lehet
 
 Egymásra épülő, egyre több dolgot bemutató példákat készítek, és a példákat kommentálom.
 
-Témák sorozata: T1, T2, ... Tn
+Témák sorozata: t1, t2, ... tn
 
-Minden témához legkevesebb 1 példa tartozik: T1 - P11; T2 - P21, P22 stb.
+Minden témához legkevesebb 1 példa tartozik: t1 - p11; t2 - p21, p22 stb.
 
 ### Név konvenció
 
@@ -21,7 +21,7 @@ Van egy nyitó lap, és egy közös stílus lap:
 * index.html
 * index.css
 
-A téma dokumentumok T előtaggal kezdődnek. A példa dokumentumok mindig egy téma dokumentumhoz kapcsolódnak. A példa dokumentum nevének eleje a téma dokumentum neve, amit P követ végül a példa szám:
+A téma dokumentumok **t** előtaggal kezdődnek. A példa dokumentumok mindig egy téma dokumentumhoz kapcsolódnak. A példa dokumentum nevének eleje a téma dokumentum neve, amit **p** követ végül a példa szám:
 * "t" , _téma_szám_ , ".html"
 * "t" , _téma_szám_ , "p", _példa_szám_ , ".html"
 * "t" , _téma_szám_ , "p", _példa_szám_ , ".css"
@@ -31,11 +31,13 @@ Példa:
 
 A 1-es témának 1 példája van.
 
-t1.html; t1p1.html, t01p01.js
+t1.html; t1p1.html, t1p1.js
 
 ### Kapcsolódó fejlesztések
 
-*HTML transzformáció.* A témák egy részét már feldolgoztam, de újra akarom fogalmazni, ki akarom egészíteni a téma- és példa dokumentumokat. Majd. Most folytatni szeretném az írást. A névkonvenció csak azonosít nem tükrözi a témák egymásra épülését, javasolt olvasási sorrendjét. Kellene egy lista a téma nevekkel. A témadokumentumokban "meg kell jelölni" a lapváltó A (=anchor) cimkék HREF tulajdonságát, hogy egy lista alapján módosítsák a téma dokumentumok A címkéjét. pedig megjelölt helyeknek kell lennie ami az A cimke
+#### HTML transzformáció
+
+A témák egy részét már feldolgoztam, de újra akarom fogalmazni, ki akarom egészíteni a téma- és példa dokumentumokat. Majd. Most folytatni szeretném az írást. A névkonvenció csak azonosít nem tükrözi a témák egymásra épülését, javasolt olvasási sorrendjét. Kellene egy lista a téma nevekkel. A téma dokumentumokban <q>meg kell jelölni</q> a lapváltó A (=anchor) címkék HREF tulajdonságát, hogy egy lista alapján módosítsák a téma dokumentumok A címkéjét.
 
 ## Inspiráció
 
