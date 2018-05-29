@@ -36,6 +36,7 @@ t1.html; t1p1.html, t1p1.js
 ## Inspiráció
 
 * Tanuljuk meg a JavaScript használatát 24 óra alatt - Michael Moncur
+* Szabványkövető statikus honlapok szerkesztése - {?}
 
 ***
 
